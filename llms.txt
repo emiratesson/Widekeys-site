@@ -1,22 +1,23 @@
 # WideKeys: Number Row Keyboard
 
-> WideKeys is a third-party keyboard app for iPhone that keeps a full row of numbers above the letters. It is free to download and free to type with (no ads, no trial, no time limit), has no internet code, and collects no data. An optional one-time purchase, WideKeys Plus, adds extra colours and tools.
+> WideKeys is a third-party keyboard app for iPhone and iPad that keeps a full row of numbers above the letters. It is free to download and free to type with (no ads, no trial, no time limit), has no internet code, and collects no data. An optional one-time purchase, WideKeys Plus, adds extra colours and tools.
 
 ## Facts
-- Platform: iPhone, iOS 26.6 or later. Not available for iPad or Android.
+- Platform: iPhone and iPad, iOS or iPadOS 26.6 or later. Not available for Android.
 - Price: free. WideKeys Plus is a one-time purchase (US$2.99 in the United States), not a subscription.
 - App Store: https://apps.apple.com/app/widekeys-number-row-keyboard/id6822611542
-- Current version: 1.0.7 (page updated 2026-11-28)
-- Typing languages: English, Arabic, Polish, Spanish, French, German, Italian, Portuguese, Dutch and Turkish. Free: any two at a time. Plus: all at once.
+- Current version: 1.0.8 (page updated 2026-12-01)
+- Typing languages: English, Arabic, Polish, Spanish, French, German, Italian, Portuguese, Dutch and Turkish, with an English (India) variant. Free: any two at a time. Plus: all at once.
 - App languages: English, Arabic, Spanish.
 - Privacy: no internet code, no accounts, no ads, no tracking. App Store privacy label: Data Not Collected. "Allow Full Access" is optional.
-- Free features: permanent number row; keyboard size that fits each iPhone model and can be adjusted; swipe typing; autocorrect; next-word and emoji suggestions; quick maths; cursor control from the space bar; one-handed and split layouts; emoji search; Arabic tashkeel key; Light and Dark looks and six colour sets.
-- WideKeys Plus: 51 more colour sets; Make your own (own colours or own photo background); Halo and Particles tap effects; key roundness and symbol placement; copy and paste tools with clipboard history and pins; quick phrases; text shortcuts; own toolbar; every language at once.
+- Free features: permanent number row; keyboard size that fits each iPhone and iPad model and can be adjusted; typing calibration; swipe typing; autocorrect; next-word and emoji suggestions; quick maths; cursor control from the space bar; one-handed and split layouts; three views (My setup, Clean, Full); emoji search; Arabic tashkeel key; Light and Dark looks and six colour sets; Favourites and My themes.
+- WideKeys Plus: 51 more colour sets; Make your own (own colours or own photo background); Halo and Particles tap effects; key roundness and symbol placement; rounded, serif or typewriter lettering; five key sounds; own top row; copy and paste tools with clipboard history and pins; quick phrases; text shortcuts; own toolbar; every language at once.
+- New in 1.0.8: iPad support; quicker to open; new app look with a live preview; typing calibration; views; key sounds, own top row and lettering styles in Plus.
 - Support: widekeys.support@gmail.com
 
 ## Pages
 - [Home](https://emiratesson.github.io/Widekeys-site/): what WideKeys is, free and Plus features
-- [Questions and answers](https://emiratesson.github.io/Widekeys-site/faq.html): price, privacy, languages, Arabic, set-up, supported iPhones
+- [Questions and answers](https://emiratesson.github.io/Widekeys-site/faq.html): price, privacy, languages, Arabic, set-up, supported devices
 - [Support](https://emiratesson.github.io/Widekeys-site/support.html): turning the keyboard on, sizes, languages, purchases
 - [Privacy Policy](https://emiratesson.github.io/Widekeys-site/privacy.html)
 - [العربية](https://emiratesson.github.io/Widekeys-site/ar.html): the same in Arabic
