@@ -23,3 +23,4 @@
 - [Support](https://emiratesson.github.io/Widekeys-site/support.html): turning the keyboard on, sizes, languages, purchases
 - [Privacy Policy](https://emiratesson.github.io/Widekeys-site/privacy.html)
 - [العربية](https://emiratesson.github.io/Widekeys-site/ar.html): the same in Arabic
+- [Español](https://emiratesson.github.io/Widekeys-site/es.html), [Deutsch](https://emiratesson.github.io/Widekeys-site/de.html), [Français](https://emiratesson.github.io/Widekeys-site/fr.html), [Italiano](https://emiratesson.github.io/Widekeys-site/it.html), [Português](https://emiratesson.github.io/Widekeys-site/pt.html), [Türkçe](https://emiratesson.github.io/Widekeys-site/tr.html): the full description in each language
