@@ -6,7 +6,7 @@
 - Platform: iPhone and iPad, iOS or iPadOS 26.6 or later. Not available for Android.
 - Price: free. WideKeys Plus is a one-time purchase (US$2.99 in the United States), not a subscription.
 - App Store: https://apps.apple.com/app/widekeys-number-row-keyboard/id6822611542
-- Current version: 1.1.0 (page updated 2026-12-06)
+- Current version: 1.1.0 (page updated 2026-12-07)
 - Typing languages: English, Arabic, Polish, Spanish, French, German, Italian, Portuguese, Dutch, Turkish, Indonesian, Filipino, Swedish, Norwegian and Danish, with an English (India) variant. Free: any two at a time. Plus: all at once.
 - App languages: English, Arabic, Spanish, French, German, Italian, Dutch, Polish, Portuguese and Turkish.
 - Privacy: no internet code, no accounts, no ads, no tracking. App Store privacy label: Data Not Collected. "Allow Full Access" is optional.
