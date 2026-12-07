@@ -3,7 +3,7 @@
   --card: #ffffff;
   --text: #1d1d1f;
   --muted: #6e6e73;
-  --accent: #4b5bff;
+  --accent: #3a50c8;
   --line: rgba(0, 0, 0, 0.08);
 }
 @media (prefers-color-scheme: dark) {
@@ -12,7 +12,7 @@
     --card: #1c1c1e;
     --text: #f5f5f7;
     --muted: #a1a1a6;
-    --accent: #8b95ff;
+    --accent: #9db0ff;
     --line: rgba(255, 255, 255, 0.12);
   }
 }
@@ -49,9 +49,9 @@ a { color: var(--accent); }
 footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 32px; }
 
 /* Home, questions and Arabic pages */
-:root { --key: #ffffff; --board: #e2e3e8; --mod: #c9ccd6; --ink: #20232c; --ret: #5651c8; }
+:root { --key: #ffffff; --board: #e2e3e8; --mod: #c9ccd6; --ink: #20232c; --ret: #3a50c8; }
 @media (prefers-color-scheme: dark) {
-  :root { --key: #35373e; --board: #1f1f1f; --mod: #26272c; --ink: #f7f7fa; --ret: #7d76f0; }
+  :root { --key: #35373e; --board: #1f1f1f; --mod: #26272c; --ink: #f7f7fa; --ret: #6f86e8; }
 }
 main { padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
 .hero { text-align: center; margin: 0 0 24px; }
